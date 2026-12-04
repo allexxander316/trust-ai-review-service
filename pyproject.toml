@@ -1,0 +1,14 @@
+[project]
+name = "trust-ai-review-service"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.162.0",
+    "langchain>=1.5.2",
+    "langchain-core>=1.7.4",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.2.24",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.8",
+    "sqlalchemy>=2.1.8",
+]
